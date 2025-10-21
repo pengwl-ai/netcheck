@@ -1,0 +1,19 @@
+# 监测配置
+monitor:
+  # 目标文件路径
+  targetsfile: "targets.txt"
+  # 检查间隔（秒）
+  checkinterval: 60
+  # 重试次数
+  maxretries: 10
+  # 重试间隔（秒）
+  retryinterval: 5
+  # ping超时时间（秒）
+  pingtimeout: 5
+
+# Webhook配置
+webhook:
+  # webhook URL
+  url: "https://qyapi.weixin.qq.com/cgi-bin/webhook/send?key=5e301412-458c-4c71-9647-2f725b113ea1"
+  # 请求超时时间（秒）
+  timeout: 10
